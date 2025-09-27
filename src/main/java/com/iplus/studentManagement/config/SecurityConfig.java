@@ -38,8 +38,7 @@ public class SecurityConfig {
         };
     }
 
-    @SuppressWarnings("deprecation")
-	@Bean
+    @Bean
     public DaoAuthenticationProvider authenticationProvider() {
         DaoAuthenticationProvider authProvider = new DaoAuthenticationProvider();
         authProvider.setUserDetailsService(userDetailsService());
